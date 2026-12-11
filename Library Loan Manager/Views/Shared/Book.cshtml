@@ -1,0 +1,33 @@
+﻿@model List<Book>
+@{
+    ViewData["Title"] = "Books";
+}
+<h2>Books</h2>
+
+<form method="get" class="d-flex gap-2 mb-3">
+    <input name="search" value="@ViewBag.Search" class="form-control" placeholder="Search title or author" />
+    <button class="btn btn-secondary">Search</button>
+    <a class="btn btn-primary" asp-action="Create">Add book</a>
+</form>
+
+<table class="table table-striped">
+    <tr><th>Title</th><th>Author</th><th>ISBN</th><th>Daily fine</th><th>Status</th><th></th></tr>
+    @foreach (var b in Model)
+    {
+        <tr>
+            <td>@b.Title</td>
+            <td>@b.Author</td>
+            <td>@b.Isbn</td>
+            <td>@b.DailyFee</td>
+            <td>@(b.IsAvailable ? "Available" : "On loan")</td>
+            <td>
+                @if (b.IsAvailable)
+                {
+                    <form asp-action="Delete" asp-route-id="@b.Id" method="post">
+                        <button class="btn btn-sm btn-danger">Delete</button>
+                    </form>
+                }
+            </td>
+        </tr>
+    }
+</table>
