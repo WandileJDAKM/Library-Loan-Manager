@@ -18,5 +18,7 @@ namespace Library_Loan_Manager.Models
         public decimal dailyfee { get; set; }
 
         public bool IsAvailable { get; set; } = true;
+
+        public List<Loan> Loans { get; set; } = new();
     }
 }
