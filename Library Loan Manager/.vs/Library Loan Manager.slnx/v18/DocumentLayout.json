@@ -3,6 +3,14 @@
   "WorkspaceRootPath": "C:\\Users\\Surf\\Documents\\GitHub\\Library-Loan-Manager\\Library Loan Manager\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{4D5DF757-1E13-432A-35D1-3CB510DF4A75}|Library Loan Manager.csproj|c:\\users\\surf\\documents\\github\\library-loan-manager\\library loan manager\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D5DF757-1E13-432A-35D1-3CB510DF4A75}|Library Loan Manager.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D5DF757-1E13-432A-35D1-3CB510DF4A75}|Library Loan Manager.csproj|c:\\users\\surf\\documents\\github\\library-loan-manager\\library loan manager\\models\\money.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D5DF757-1E13-432A-35D1-3CB510DF4A75}|Library Loan Manager.csproj|solutionrelative:models\\money.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{4D5DF757-1E13-432A-35D1-3CB510DF4A75}|Library Loan Manager.csproj|c:\\users\\surf\\documents\\github\\library-loan-manager\\library loan manager\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4D5DF757-1E13-432A-35D1-3CB510DF4A75}|Library Loan Manager.csproj|solutionrelative:data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -33,10 +41,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{4D5DF757-1E13-432A-35D1-3CB510DF4A75}|Library Loan Manager.csproj|c:\\users\\surf\\documents\\github\\library-loan-manager\\library loan manager\\views\\shared\\book.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{4D5DF757-1E13-432A-35D1-3CB510DF4A75}|Library Loan Manager.csproj|solutionrelative:views\\shared\\book.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4D5DF757-1E13-432A-35D1-3CB510DF4A75}|Library Loan Manager.csproj|c:\\users\\surf\\documents\\github\\library-loan-manager\\library loan manager\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4D5DF757-1E13-432A-35D1-3CB510DF4A75}|Library Loan Manager.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -46,24 +50,24 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "Loan.cs",
-              "DocumentMoniker": "C:\\Users\\Surf\\Documents\\GitHub\\Library-Loan-Manager\\Library Loan Manager\\Models\\Loan.cs",
-              "RelativeDocumentMoniker": "Models\\Loan.cs",
-              "ToolTip": "C:\\Users\\Surf\\Documents\\GitHub\\Library-Loan-Manager\\Library Loan Manager\\Models\\Loan.cs",
-              "RelativeToolTip": "Models\\Loan.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABGAAAAAAAAAA==",
+              "Title": "Money.cs",
+              "DocumentMoniker": "C:\\Users\\Surf\\Documents\\GitHub\\Library-Loan-Manager\\Library Loan Manager\\Models\\Money.cs",
+              "RelativeDocumentMoniker": "Models\\Money.cs",
+              "ToolTip": "C:\\Users\\Surf\\Documents\\GitHub\\Library-Loan-Manager\\Library Loan Manager\\Models\\Money.cs",
+              "RelativeToolTip": "Models\\Money.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAA+AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-11T11:14:53.78Z",
+              "WhenOpened": "2026-12-11T12:06:59.823Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 5,
               "Title": "Member.cs",
               "DocumentMoniker": "C:\\Users\\Surf\\Documents\\GitHub\\Library-Loan-Manager\\Library Loan Manager\\Models\\Member.cs",
               "RelativeDocumentMoniker": "Models\\Member.cs",
@@ -71,12 +75,11 @@
               "RelativeToolTip": "Models\\Member.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-11T11:10:52.245Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-11T11:10:52.245Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 9,
               "Title": "Book.cshtml",
               "DocumentMoniker": "C:\\Users\\Surf\\Documents\\GitHub\\Library-Loan-Manager\\Library Loan Manager\\Views\\Shared\\Book.cshtml",
               "RelativeDocumentMoniker": "Views\\Shared\\Book.cshtml",
@@ -88,7 +91,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 6,
               "Title": "BooksController.cs",
               "DocumentMoniker": "C:\\Users\\Surf\\Documents\\GitHub\\Library-Loan-Manager\\Library Loan Manager\\Controllers\\BooksController.cs",
               "RelativeDocumentMoniker": "Controllers\\BooksController.cs",
@@ -96,12 +99,11 @@
               "RelativeToolTip": "Controllers\\BooksController.cs",
               "ViewState": "AgIAAAwAAAAAAAAAAAAowBEAAAAuAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-11T10:08:01.468Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-11T10:08:01.468Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "AppDbContext.cs",
               "DocumentMoniker": "C:\\Users\\Surf\\Documents\\GitHub\\Library-Loan-Manager\\Library Loan Manager\\Data\\AppDbContext.cs",
               "RelativeDocumentMoniker": "Data\\AppDbContext.cs",
@@ -114,7 +116,32 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Surf\\Documents\\GitHub\\Library-Loan-Manager\\Library Loan Manager\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Surf\\Documents\\GitHub\\Library-Loan-Manager\\Library Loan Manager\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T09:50:17.061Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Loan.cs",
+              "DocumentMoniker": "C:\\Users\\Surf\\Documents\\GitHub\\Library-Loan-Manager\\Library Loan Manager\\Models\\Loan.cs",
+              "RelativeDocumentMoniker": "Models\\Loan.cs",
+              "ToolTip": "C:\\Users\\Surf\\Documents\\GitHub\\Library-Loan-Manager\\Library Loan Manager\\Models\\Loan.cs",
+              "RelativeToolTip": "Models\\Loan.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T11:14:53.78Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "Book.cs",
               "DocumentMoniker": "C:\\Users\\Surf\\Documents\\GitHub\\Library-Loan-Manager\\Library Loan Manager\\Models\\Book.cs",
               "RelativeDocumentMoniker": "Models\\Book.cs",
@@ -122,12 +149,11 @@
               "RelativeToolTip": "Models\\Book.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAA2AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-11T09:19:26.246Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-11T09:19:26.246Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 8,
               "Title": "Create.cshtml",
               "DocumentMoniker": "C:\\Users\\Surf\\Documents\\GitHub\\Library-Loan-Manager\\Library Loan Manager\\Views\\Create.cshtml",
               "RelativeDocumentMoniker": "Views\\Create.cshtml",
@@ -139,7 +165,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 7,
               "Title": "Layout.cshtml",
               "DocumentMoniker": "C:\\Users\\Surf\\Documents\\GitHub\\Library-Loan-Manager\\Library Loan Manager\\Views\\Shared\\Layout.cshtml",
               "RelativeDocumentMoniker": "Views\\Shared\\Layout.cshtml",
@@ -148,18 +174,6 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-12-11T11:04:35.49Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Surf\\Documents\\GitHub\\Library-Loan-Manager\\Library Loan Manager\\Program.cs",
-              "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "C:\\Users\\Surf\\Documents\\GitHub\\Library-Loan-Manager\\Library Loan Manager\\Program.cs",
-              "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAACcAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-11T09:50:17.061Z"
             }
           ]
         }
