@@ -1,8 +1,27 @@
-﻿@{
-    ViewData["Title"] = "Home Page";
+﻿@model List<Loan>
+@{
+    ViewData["Title"] = "Loans";
 }
-
-<div class="text-center">
-    <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
-</div>
+<h2>Loans</h2>
+<a class="btn btn-primary mb-3" asp-action="Create">New loan</a>
+<table class="table table-striped">
+    <tr><th>Book</th><th>Member</th><th>Due</th><th>Status</th><th>Fine</th><th></th></tr>
+    @foreach (var l in Model)
+    {
+        <tr class="@(l.IsOverdue() ? "table-danger" : "")">
+            <td>@l.Book?.Title</td>
+            <td>@l.Member?.FullName</td>
+            <td>@l.DueDate.ToString("yyyy-MM-dd")</td>
+            <td>@(l.ReturnedDate is null ? (l.IsOverdue() ? "Overdue" : "Active") : "Returned")</td>
+            <td>@l.CalculateFine()</td>
+            <td>
+                @if (l.ReturnedDate is null)
+                {
+                    <form asp-action="Return" asp-route-id="@l.Id" method="post">
+                        <button class="btn btn-sm btn-success">Return</button>
+                    </form>
+                }
+            </td>
+        </tr>
+    }
+</table>

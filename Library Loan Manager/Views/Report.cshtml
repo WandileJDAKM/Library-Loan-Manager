@@ -1,0 +1,12 @@
+﻿@model List<MemberSummary>
+@{
+    ViewData["Title"] = "Report";
+}
+<h2>Member loan &amp; fine summary</h2>
+<table class="table table-striped">
+    <tr><th>Member</th><th>Total loans</th><th>Overdue</th><th>Total fines</th></tr>
+    @foreach (var s in Model)
+    {
+        <tr><td>@s.Member</td><td>@s.TotalLoans</td><td>@s.OverdueLoans</td><td>@s.TotalFines</td></tr>
+    }
+</table>
