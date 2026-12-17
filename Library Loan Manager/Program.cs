@@ -1,5 +1,8 @@
 using Library_Loan_Manager.Data;
+using Library_Loan_Manager.Services;
 using Microsoft.EntityFrameworkCore;
+
+
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -7,6 +10,8 @@ var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddControllersWithViews();
 
 builder.Services.AddDbContext<AppDbContext>(options => options.UseSqlite("Data Source=library.db"));
+
+builder.Services.AddScoped<AuditLogger>();
 
 var app = builder.Build();
 
@@ -22,6 +27,7 @@ using (var scope = app.Services.CreateScope())
         // The default HSTS value is 30 days. You may want to change this for production scenarios, see https://aka.ms/aspnetcore-hsts.
         app.UseHsts();
     }
+
 
 app.UseHttpsRedirection();
 app.UseRouting();
