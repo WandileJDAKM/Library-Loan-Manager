@@ -15,7 +15,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Library Loan Manager")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+198bfbe0fe181a2875cf5c781187da31f6f6817f")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+30cec5ab46d4aa0936496c9a465b6e530d9aa42f")]
 [assembly: System.Reflection.AssemblyProductAttribute("Library Loan Manager")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Library Loan Manager")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
