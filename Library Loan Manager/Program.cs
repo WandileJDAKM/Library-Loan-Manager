@@ -13,6 +13,8 @@ builder.Services.AddDbContext<AppDbContext>(options => options.UseSqlite("Data S
 
 builder.Services.AddScoped<AuditLogger>();
 
+builder.Services.AddScoped<ReportService>();
+
 var app = builder.Build();
 
 using (var scope = app.Services.CreateScope())
