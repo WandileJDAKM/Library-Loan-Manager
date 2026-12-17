@@ -21,7 +21,7 @@ namespace Library_Loan_Manager.Services
                 {
                     l.Id,
                     Book = l.Book!.Title,
-                    Member = l.Member!.FullName,
+                    Member = l.Member!.Name,
                     l.DueDate,
                     DaysOverdue = l.DaysOverdue(),
                     Fine = l.CalculateFine().ToString()
@@ -36,7 +36,7 @@ namespace Library_Loan_Manager.Services
             var loans = await _db.Loans.Include(l => l.Book).Include(l => l.Member).ToListAsync();
 
             var grouped = loans
-                .GroupBy(l => l.Member!.FullName)                    // one group per member
+                .GroupBy(l => l.Member!.Name)                    // one group per member
                 .Select(g => new                                     // anonymous type again
                 {
                     Member = g.Key,

@@ -10,7 +10,7 @@
     {
         <tr class="@(l.IsOverdue() ? "table-danger" : "")">
             <td>@l.Book?.Title</td>
-            <td>@l.Member?.FullName</td>
+            <td>@l.Member?.Name</td>
             <td>@l.DueDate.ToString("yyyy-MM-dd")</td>
             <td>@(l.ReturnedDate is null ? (l.IsOverdue() ? "Overdue" : "Active") : "Returned")</td>
             <td>@l.CalculateFine()</td>

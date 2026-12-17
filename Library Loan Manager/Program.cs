@@ -1,4 +1,5 @@
 using Library_Loan_Manager.Data;
+using Library_Loan_Manager.Models;
 using Library_Loan_Manager.Services;
 using Microsoft.EntityFrameworkCore;
 
@@ -30,6 +31,34 @@ using (var scope = app.Services.CreateScope())
         app.UseHsts();
     }
 
+using (var scope = app.Services.CreateScope())
+{
+    var db = scope.ServiceProvider.GetRequiredService<AppDbContext>();
+    db.Database.EnsureCreated();
+
+    if (!db.Books.Any())
+    {
+        db.Books.AddRange(
+            new Book { Title = "Pro C# 10 with .NET 6", Author = "Troelsen & Japikse", Isbn = "978-1-4842-7868-0", DailyFee = 5.50m },
+            new Book { Title = "C# Player's Guide", Author = "R.B. Whitaker", Isbn = "978-0-9855801-3-6", DailyFee = 4.00m },
+            new Book { Title = "Visual C# 2017", Author = "J. Farrell", Isbn = "978-1-337-10211-1", DailyFee = 3.25m });
+        db.Members.AddRange(
+            new Member { Name = "Thabo Mokoena", Email = "thabo@example.com" },
+            new Member { Name = "Aisha Patel", Email = "aisha@example.com" });
+        db.SaveChanges();
+
+        // one overdue loan (due 6 days ago) so the report has data
+        db.Loans.Add(new Loan
+        {
+            BookID = 1,
+            MemberID = 1,
+            LoanDate = DateTime.Today.AddDays(-20),
+            DueDate = DateTime.Today.AddDays(-6)
+        });
+        db.Books.Find(1)!.IsAvailable = false;
+        db.SaveChanges();
+    }
+}
 
 app.UseHttpsRedirection();
 app.UseRouting();
