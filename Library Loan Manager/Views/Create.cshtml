@@ -6,12 +6,12 @@
 <form asp-action="Create" method="post">
     <div asp-validation-summary="All" class="text-danger"></div>
     <div class="mb-3">
-        <label asp-for="BookId" class="form-label">Book</label>
-        <select asp-for="BookId" asp-items="ViewBag.Books" class="form-select"></select>
+        <label asp-for="BookID" class="form-label">Book</label>
+        <select asp-for="BookID" asp-items="ViewBag.Books" class="form-select"></select>
     </div>
     <div class="mb-3">
-        <label asp-for="MemberId" class="form-label">Member</label>
-        <select asp-for="MemberId" asp-items="ViewBag.Members" class="form-select"></select>
+        <label asp-for="MemberID" class="form-label">Member</label>
+        <select asp-for="MemberID" asp-items="ViewBag.Members" class="form-select"></select>
     </div>
     <div class="mb-3">
         <label asp-for="LoanDate" class="form-label"></label>

@@ -15,11 +15,10 @@ namespace Library_Loan_Manager.Extensions
 
         public static Money CalculateFine(this Loan loan)
         {
-            var fee = new Money(loan.Book?.DailyFee ?? 0);
+            var fee = new Money(loan.Book?.dailyfee ?? 0);
             return fee * loan.DaysOverdue();                          // our overloaded * operator
         }
 
-        // Extension on a collection: lets us chain it in LINQ
         public static IEnumerable<Loan> Overdue(this IEnumerable<Loan> loans) =>
             loans.Where(l => l.IsOverdue());
     }

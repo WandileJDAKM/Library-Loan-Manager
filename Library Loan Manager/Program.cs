@@ -16,6 +16,10 @@ builder.Services.AddScoped<AuditLogger>();
 
 builder.Services.AddScoped<ReportService>();
 
+builder.Services.AddControllersWithViews()
+    .AddJsonOptions(o => o.JsonSerializerOptions.ReferenceHandler =
+        System.Text.Json.Serialization.ReferenceHandler.IgnoreCycles);
+
 var app = builder.Build();
 
 using (var scope = app.Services.CreateScope())
@@ -39,15 +43,14 @@ using (var scope = app.Services.CreateScope())
     if (!db.Books.Any())
     {
         db.Books.AddRange(
-            new Book { Title = "Pro C# 10 with .NET 6", Author = "Troelsen & Japikse", Isbn = "978-1-4842-7868-0", DailyFee = 5.50m },
-            new Book { Title = "C# Player's Guide", Author = "R.B. Whitaker", Isbn = "978-0-9855801-3-6", DailyFee = 4.00m },
-            new Book { Title = "Visual C# 2017", Author = "J. Farrell", Isbn = "978-1-337-10211-1", DailyFee = 3.25m });
+            new Book { Title = "Pro C# 10 with .NET 6", Author = "Troelsen & Japikse", Isbn = "978-1-4842-7868-0", dailyfee = 5.50m },
+            new Book { Title = "C# Player's Guide", Author = "R.B. Whitaker", Isbn = "978-0-9855801-3-6", dailyfee = 4.00m },
+            new Book { Title = "Visual C# 2017", Author = "J. Farrell", Isbn = "978-1-337-10211-1", dailyfee = 3.25m });
         db.Members.AddRange(
             new Member { Name = "Thabo Mokoena", Email = "thabo@example.com" },
             new Member { Name = "Aisha Patel", Email = "aisha@example.com" });
         db.SaveChanges();
 
-        // one overdue loan (due 6 days ago) so the report has data
         db.Loans.Add(new Loan
         {
             BookID = 1,

@@ -5,7 +5,7 @@ namespace Library_Loan_Manager.Models
     {
         public int Id { get; set; }
         [Required] 
-        public string BookID { get; set; }
+        public int BookID { get; set; }
         public Book Book { get; set; }
 
         [Required] 
@@ -14,6 +14,6 @@ namespace Library_Loan_Manager.Models
 
         public DateTime LoanDate { get; set; } = DateTime.Today;
         public DateTime DueDate { get; set; } = DateTime.Today.AddDays(14);
-        public DateTime ReturnedDate { get; set; } // null = still out
+        public DateTime? ReturnedDate { get; set; } // null = still out
     }
 }

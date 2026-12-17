@@ -10,6 +10,7 @@
         public static Money operator +(Money a, Money b) => new(a.Amount + b.Amount);
         public static Money operator -(Money a, Money b) => new(a.Amount - b.Amount);
         public static Money operator *(Money a, Money b) => new(a.Amount * b.Amount);
+        public static Money operator *(Money a, decimal times) => new(a.Amount * times);
 
         public static bool operator ==(Money a, Money b) => a.Amount == b.Amount;
         public static bool operator !=(Money a, Money b) => !(a == b);

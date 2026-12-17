@@ -18,12 +18,12 @@
             <td>@b.Title</td>
             <td>@b.Author</td>
             <td>@b.Isbn</td>
-            <td>@b.DailyFee</td>
+            <td>@b.dailyfee</td>
             <td>@(b.IsAvailable ? "Available" : "On loan")</td>
             <td>
                 @if (b.IsAvailable)
                 {
-                    <form asp-action="Delete" asp-route-id="@b.Id" method="post">
+                    <form asp-action="Delete" asp-route-id="@b.ID" method="post">
                         <button class="btn btn-sm btn-danger">Delete</button>
                     </form>
                 }

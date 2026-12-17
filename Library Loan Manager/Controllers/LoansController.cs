@@ -15,12 +15,22 @@ namespace Library_Loan_Manager.Controllers
         private readonly ReportService _reports;
 
         public LoansController(AppDbContext db, AuditLogger audit, ReportService reports)
-        { _db = db; _audit = audit; _reports = reports; }
+        { 
+            _db = db;
+            _audit = audit;
+            _reports = reports; 
+        }
 
-        public async Task<IActionResult> Index() =>
-            View(await _db.Loans.Include(l => l.Book).Include(l => l.Member)
-                                .OrderByDescending(l => l.LoanDate).ToListAsync());
+        public async Task<IActionResult> Index()
+        {
+            var loans = await _db.Loans
+                .Include(l => l.Book)
+                .Include(l => l.Member)
+                .OrderByDescending(l => l.LoanDate)
+                .ToListAsync();
 
+            return View(loans);     // this becomes "Model" in the view
+        }
         public async Task<IActionResult> Create()
         {
             await LoadListsAsync();
